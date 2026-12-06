@@ -16666,14 +16666,14 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libmtkcam_ulog",
                 "libmtkcam_imgbuf",
+                "libcutils",
+                "liblog",
+                "libutils",
+                "libmtkcam_metadata",
                 "libcamalgo.fdft",
                 "libmtkcam_hwutils",
-                "libcutils",
-                "libutils",
-                "liblog",
-                "libz",
-                "libmibokeh_mt6873",
-                "libmtkcam_metadata",
+                "hq_algoutils",
+                "libanc_single_rt_bokeh",
                 "libc++",
                 "libc",
                 "libm",
@@ -21752,7 +21752,7 @@ cc_prebuilt_library_shared {
                 "libhidlbase",
                 "libhidlmemory",
                 "liblog",
-                "libprotobuf-cpp-full-v29",
+                "libprotobuf-cpp-full-3.9.1-vendorcompat",
                 "libutils",
                 "libc++",
                 "libc",
@@ -21834,7 +21834,7 @@ cc_prebuilt_library_shared {
                 "libcrypto",
                 "libhidlbase",
                 "liblog",
-                "libprotobuf-cpp-full-v29",
+                "libprotobuf-cpp-full-3.9.1-vendorcompat",
                 "libstagefright_foundation-v33",
                 "libutils",
                 "libc++",
@@ -25338,4 +25338,28 @@ vintf_fragment {
     name: "camellia_vintf_mtk_lbs_service",
     src: "proprietary/vendor/etc/vintf/manifest/mtk_lbs_service.xml",
     vendor: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libanc_single_rt_bokeh",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libanc_single_rt_bokeh.so",
+            ],
+            shared_libs: [
+                "libdl",
+                "libm",
+                "liblog",
+                "libc",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
 }

@@ -886,6 +886,7 @@ PRODUCT_PACKAGES += \
     libanc_fullhdr \
     libanc_night \
     libanc_night_preview \
+    libanc_single_rt_bokeh \
     libappgamepq \
     libarcbokeh.preview \
     libarcsoft_beautyshot \
