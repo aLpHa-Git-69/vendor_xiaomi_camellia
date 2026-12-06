@@ -21752,7 +21752,7 @@ cc_prebuilt_library_shared {
                 "libhidlbase",
                 "libhidlmemory",
                 "liblog",
-                "libprotobuf-cpp-full-3.9.1",
+                "libprotobuf-cpp-full-v29",
                 "libutils",
                 "libc++",
                 "libc",
@@ -21834,7 +21834,7 @@ cc_prebuilt_library_shared {
                 "libcrypto",
                 "libhidlbase",
                 "liblog",
-                "libprotobuf-cpp-full-3.9.1",
+                "libprotobuf-cpp-full-v29",
                 "libstagefright_foundation-v33",
                 "libutils",
                 "libc++",
@@ -25284,4 +25284,58 @@ cc_prebuilt_binary {
     },
     prefer: true,
     soc_specific: true,
+}
+
+vintf_fragment {
+    name: "camellia_vintf_android.hardware.tetheroffload-V1-service",
+    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.tetheroffload-V1-service.xml",
+    vendor: true,
+}
+
+vintf_fragment {
+    name: "camellia_vintf_gnss-default",
+    src: "proprietary/vendor/etc/vintf/manifest/gnss-default.xml",
+    vendor: true,
+}
+
+vintf_fragment {
+    name: "camellia_vintf_gnss-mtk",
+    src: "proprietary/vendor/etc/vintf/manifest/gnss-mtk.xml",
+    vendor: true,
+}
+
+vintf_fragment {
+    name: "camellia_vintf_manifest_allocator",
+    src: "proprietary/vendor/etc/vintf/manifest/manifest_allocator.xml",
+    vendor: true,
+}
+
+vintf_fragment {
+    name: "camellia_vintf_manifest_android.hardware.drm@1.4-service.widevine",
+    src: "proprietary/vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.4-service.widevine.xml",
+    vendor: true,
+}
+
+vintf_fragment {
+    name: "camellia_vintf_manifest_hwcomposer",
+    src: "proprietary/vendor/etc/vintf/manifest/manifest_hwcomposer.xml",
+    vendor: true,
+}
+
+vintf_fragment {
+    name: "camellia_vintf_manifest_media_c2_default",
+    src: "proprietary/vendor/etc/vintf/manifest/manifest_media_c2_default.xml",
+    vendor: true,
+}
+
+vintf_fragment {
+    name: "camellia_vintf_mapper.mediatek",
+    src: "proprietary/vendor/etc/vintf/manifest/mapper.mediatek.xml",
+    vendor: true,
+}
+
+vintf_fragment {
+    name: "camellia_vintf_mtk_lbs_service",
+    src: "proprietary/vendor/etc/vintf/manifest/mtk_lbs_service.xml",
+    vendor: true,
 }
