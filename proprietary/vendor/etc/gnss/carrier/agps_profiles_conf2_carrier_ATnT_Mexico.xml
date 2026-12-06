@@ -5,21 +5,10 @@
        auto_profile_enable is not supported.
   -->
 
-  <!--  modify  by wangzhengyuan for HQ-106201
   <cur_supl_profile name="ATnT_Mexico"
       addr="supl.attmex.mx"
       port="7275"
       tls="true"
-  />
-  -->
-
-    <cur_supl_profile name="ATnT_Mexico"
-      addr="supl.attmex.mx"
-      port="7275"
-      tls="true"
-      supl_version="2"
-      tls_version="1"
-      sha_version="0"
   />
 
   <cdma_profile name="CDMA1"
@@ -36,7 +25,7 @@
   />
 
   <up_setting
-    ca_enable="true"
+    imsi_enable="true"
     dedicated_apn_enable="true"
     esupl_apn_mode="3"
   />

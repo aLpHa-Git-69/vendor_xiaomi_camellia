@@ -6,8 +6,12 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/xiaomi/camellia
 
 PRODUCT_COPY_FILES += \
+    vendor/xiaomi/camellia/proprietary/vendor/bin/lib3a.ccu.ddr:$(TARGET_COPY_OUT_VENDOR)/bin/lib3a.ccu.ddr \
+    vendor/xiaomi/camellia/proprietary/vendor/bin/lib3a.ccu.dm:$(TARGET_COPY_OUT_VENDOR)/bin/lib3a.ccu.dm \
+    vendor/xiaomi/camellia/proprietary/vendor/bin/lib3a.ccu.pm:$(TARGET_COPY_OUT_VENDOR)/bin/lib3a.ccu.pm \
     vendor/xiaomi/camellia/proprietary/vendor/etc/.tp/thermal.conf:$(TARGET_COPY_OUT_VENDOR)/etc/.tp/thermal.conf \
     vendor/xiaomi/camellia/proprietary/vendor/etc/.tp/thermal.off.conf:$(TARGET_COPY_OUT_VENDOR)/etc/.tp/thermal.off.conf \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/MNL_Config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/MNL_Config.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/AudioParamOptions.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/AudioParamOptions.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/AudioParamOptions_vext.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/AudioParamOptions_vext.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/BtInfo_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/BtInfo_AudioParam.xml \
@@ -16,6 +20,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/CRSVolUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/CRSVolUI_ParamUnitDesc.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/CRSVol_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/CRSVol_AudioParam.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/CRSVol_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/CRSVol_ParamUnitDesc.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/Codec_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Codec_AudioParam.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/Codec_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Codec_ParamUnitDesc.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/HpImpedance_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/HpImpedance_AudioParam.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/HpImpedance_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/HpImpedance_ParamUnitDesc.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/MicInfo_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/MicInfo_AudioParam.xml \
@@ -35,10 +41,14 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/Playback_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Playback_AudioParam.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/Playback_ParamTreeView.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Playback_ParamTreeView.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/Playback_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Playback_ParamUnitDesc.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/Power_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Power_AudioParam.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/Power_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/Power_ParamUnitDesc.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/RecordDMNR_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordDMNR_AudioParam.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/RecordDMNR_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordDMNR_ParamUnitDesc.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/RecordFIR_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordFIR_AudioParam.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/RecordFIR_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordFIR_ParamUnitDesc.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/RecordGainBoost_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordGainBoost_AudioParam.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/RecordGainBoost_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordGainBoost_ParamUnitDesc.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/RecordUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordUI_AudioParam.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/RecordUI_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordUI_ParamUnitDesc.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/RecordVolUI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/RecordVolUI_AudioParam.xml \
@@ -56,10 +66,14 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/SmartPa_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SmartPa_ParamUnitDesc.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/SoundEnhancement_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SoundEnhancement_AudioParam.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/SoundEnhancement_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SoundEnhancement_ParamUnitDesc.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/SpeechAcousticShock_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechAcousticShock_AudioParam.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/SpeechAcousticShock_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechAcousticShock_ParamUnitDesc.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/SpeechDMNR_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechDMNR_AudioParam.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/SpeechDMNR_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechDMNR_ParamUnitDesc.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/SpeechEchoRef_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechEchoRef_AudioParam.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/SpeechEchoRef_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechEchoRef_ParamUnitDesc.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/SpeechGainBoost_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechGainBoost_AudioParam.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/SpeechGainBoost_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechGainBoost_ParamUnitDesc.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/SpeechGeneral_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechGeneral_AudioParam.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/SpeechGeneral_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechGeneral_ParamUnitDesc.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/SpeechMagiClarity_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/SpeechMagiClarity_AudioParam.xml \
@@ -98,6 +112,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/VoIP_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIP_ParamUnitDesc.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/VoIPv2DMNR_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2DMNR_AudioParam.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/VoIPv2DMNR_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2DMNR_ParamUnitDesc.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/VoIPv2GainBoost_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2GainBoost_AudioParam.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/VoIPv2GainBoost_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2GainBoost_ParamUnitDesc.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/VoIPv2General_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2General_AudioParam.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/VoIPv2General_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2General_ParamUnitDesc.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/VoIPv2UI_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2UI_AudioParam.xml \
@@ -105,6 +121,10 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/VoIPv2_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2_AudioParam.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/VoIPv2_ParamTreeView.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2_ParamTreeView.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/VoIPv2_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoIPv2_ParamUnitDesc.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/VoWCommonSetting_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWCommonSetting_AudioParam.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/VoWCommonSetting_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWCommonSetting_ParamUnitDesc.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/VoWCompatibilityCode_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWCompatibilityCode_AudioParam.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/VoWCompatibilityCode_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWCompatibilityCode_ParamUnitDesc.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/VoWDspAec_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWDspAec_AudioParam.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/VoWDspAec_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWDspAec_ParamUnitDesc.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param/VoWEngineFeature_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/VoWEngineFeature_AudioParam.xml \
@@ -223,6 +243,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param_global/VolumeGainMap_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_global/VolumeGainMap_ParamUnitDesc.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param_global/Volume_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_global/Volume_AudioParam.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/audio_param_global/Volume_ParamUnitDesc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param_global/Volume_ParamUnitDesc.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/aurisys_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/aurisys_config.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/aurisys_config_rv.xml:$(TARGET_COPY_OUT_VENDOR)/etc/aurisys_config_rv.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/camera/CFR_para_Macro_i.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/CFR_para_Macro_i.bin \
     vendor/xiaomi/camellia/proprietary/vendor/etc/camera/CFR_para_Macro_ii.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/CFR_para_Macro_ii.bin \
     vendor/xiaomi/camellia/proprietary/vendor/etc/camera/CFR_para_Wide_H_i.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/CFR_para_Wide_H_i.bin \
@@ -242,17 +264,22 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/camellia/proprietary/vendor/etc/ecc_list_OP12.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP12.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/ecc_list_OP17.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP17.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/ecc_list_OP18.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP18.xml \
-    vendor/xiaomi/camellia/proprietary/vendor/etc/ecc_list_OP20.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP20.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/ecc_list_OP236.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP236.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/ecc_list_preference.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_preference.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/gnss/agps_profiles_conf2.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/agps_profiles_conf2.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_ATnT_Mexico.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_ATnT_Mexico.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_ATnT_US.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_ATnT_US.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_CBN.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_CBN.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_CMCC.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_CMCC.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_CT.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_CT.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_CU.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_CU.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Claro_Columbia.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Claro_Columbia.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Claro_Peru.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Claro_Peru.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_DoCoMo.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_DoCoMo.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Entel_Peru.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Entel_Peru.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_KDDI.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_KDDI.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Movistar_Peru.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Movistar_Peru.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Rakuten.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Rakuten.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_SK_Telecom.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_SK_Telecom.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_SoftBank.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_SoftBank.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Sprint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Sprint.xml \
@@ -260,14 +287,21 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/camellia/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Test_SIM1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Test_SIM1.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Test_SIM2.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Test_SIM2.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Verizon_Wireless.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Verizon_Wireless.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/gralloc/cam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/cam.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/gralloc/dpu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/dpu.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/gralloc/dpu_aeu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/dpu_aeu.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/gralloc/gpu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/gpu.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/gralloc/vpu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/vpu.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/init/android.hardware.drm@1.4-service.widevine.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.4-service.widevine.rc \
     vendor/xiaomi/camellia/proprietary/vendor/etc/init/android.hardware.gnss-service.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gnss-service.mediatek.rc \
-    vendor/xiaomi/camellia/proprietary/vendor/etc/init/android.hardware.graphics.allocator@4.0-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator@4.0-service-mediatek.rc \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/init/android.hardware.graphics.allocator-V2-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator-V2-service-mediatek.rc \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/init/android.hardware.graphics.composer@3.3-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.composer@3.3-service.rc \
     vendor/xiaomi/camellia/proprietary/vendor/etc/init/android.hardware.keymaster@4.1-service.beanpod.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.keymaster@4.1-service.beanpod.rc \
-    vendor/xiaomi/camellia/proprietary/vendor/etc/init/android.hardware.media.c2@1.2-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.media.c2@1.2-mediatek.rc \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/init/android.hardware.media.c2-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.media.c2-mediatek.rc \
     vendor/xiaomi/camellia/proprietary/vendor/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/init/android.hardware.tetheroffload-V1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.tetheroffload-V1-service.rc \
     vendor/xiaomi/camellia/proprietary/vendor/etc/init/camerahalserver.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/camerahalserver.rc \
-    vendor/xiaomi/camellia/proprietary/vendor/etc/init/chipinfo_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/chipinfo_init.rc \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/init/display.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/display.rc \
     vendor/xiaomi/camellia/proprietary/vendor/etc/init/fuelgauged_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/fuelgauged_init.rc \
     vendor/xiaomi/camellia/proprietary/vendor/etc/init/fuelgauged_nvram_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/fuelgauged_nvram_init.rc \
     vendor/xiaomi/camellia/proprietary/vendor/etc/init/gsm0710muxd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/gsm0710muxd.rc \
@@ -280,25 +314,48 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/camellia/proprietary/vendor/etc/init/init.thermal.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.thermal.rc \
     vendor/xiaomi/camellia/proprietary/vendor/etc/init/init.thermal_manager.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.thermal_manager.rc \
     vendor/xiaomi/camellia/proprietary/vendor/etc/init/init.thermalloadalgod.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.thermalloadalgod.rc \
-    vendor/xiaomi/camellia/proprietary/vendor/etc/init/init.vtservice_hidl.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vtservice_hidl.rc \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/init/init.vtservice_aidl.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vtservice_aidl.rc \
     vendor/xiaomi/camellia/proprietary/vendor/etc/init/init.wlan_drv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.wlan_drv.rc \
     vendor/xiaomi/camellia/proprietary/vendor/etc/init/init.wmt_drv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.wmt_drv.rc \
-    vendor/xiaomi/camellia/proprietary/vendor/etc/init/lbs_hidl_service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/lbs_hidl_service.rc \
     vendor/xiaomi/camellia/proprietary/vendor/etc/init/microtrust.bp_kmsetkey_ca.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/microtrust.bp_kmsetkey_ca.rc \
     vendor/xiaomi/camellia/proprietary/vendor/etc/init/microtrust.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/microtrust.rc \
     vendor/xiaomi/camellia/proprietary/vendor/etc/init/mtk_agpsd_p.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtk_agpsd_p.rc \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/init/mtk_lbs_service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtk_lbs_service.rc \
     vendor/xiaomi/camellia/proprietary/vendor/etc/init/mtkrild.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtkrild.rc \
     vendor/xiaomi/camellia/proprietary/vendor/etc/init/netdagent.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/netdagent.rc \
     vendor/xiaomi/camellia/proprietary/vendor/etc/init/nvram_daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nvram_daemon.rc \
-    vendor/xiaomi/camellia/proprietary/vendor/etc/init/tetheroffloadservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tetheroffloadservice.rc \
-    vendor/xiaomi/camellia/proprietary/vendor/etc/init/vendor.mediatek.hardware.mms@1.6-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mms@1.6-service.rc \
-    vendor/xiaomi/camellia/proprietary/vendor/etc/init/vendor.mediatek.hardware.nvram@1.1-sevice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.nvram@1.1-sevice.rc \
-    vendor/xiaomi/camellia/proprietary/vendor/etc/init/vendor.mediatek.hardware.pq@2.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.pq@2.2-service.rc \
-    vendor/xiaomi/camellia/proprietary/vendor/etc/init/vpud.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vpud.rc \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/init/v3avpud.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/v3avpud.rc \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/init/vendor.mediatek.hardware.mmagent-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mmagent-service.rc \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/init/vendor.mediatek.hardware.mms-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mms-service.rc \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/init/vendor.mediatek.hardware.nvram-sevice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.nvram-sevice.rc \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/init/vendor.mediatek.hardware.pq_aidl-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.pq_aidl-service.rc \
     vendor/xiaomi/camellia/proprietary/vendor/etc/init/wlan_assistant.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wlan_assistant.rc \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/mali_platform.config:$(TARGET_COPY_OUT_VENDOR)/etc/mali_platform.config \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/mpe.conf:$(TARGET_COPY_OUT_VENDOR)/etc/mpe.conf \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/pq_flag.xml:$(TARGET_COPY_OUT_VENDOR)/etc/pq_flag.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/public.libraries.txt:$(TARGET_COPY_OUT_VENDOR)/etc/public.libraries.txt \
     vendor/xiaomi/camellia/proprietary/vendor/etc/seccomp_policy/android.hardware.media.c2@1.2-extended-seccomp-policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/android.hardware.media.c2@1.2-extended-seccomp-policy \
     vendor/xiaomi/camellia/proprietary/vendor/etc/seccomp_policy/android.hardware.media.c2@1.2-mediatek-seccomp-policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/android.hardware.media.c2@1.2-mediatek-seccomp-policy \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/security/cacerts_supl/111e6273.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/111e6273.0 \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/security/cacerts_supl/3ad48a91.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/3ad48a91.0 \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/security/cacerts_supl/4bcd7fc4.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/4bcd7fc4.0 \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/security/cacerts_supl/7651b327.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/7651b327.0 \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/security/cacerts_supl/c542733d.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/c542733d.0 \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/security/cacerts_supl/cec771d5.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/cec771d5.0 \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/security/cacerts_supl/f336e3d1.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/f336e3d1.0 \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/security/cacerts_supl/lab/18dc3a8d.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/lab/18dc3a8d.0 \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/security/cacerts_supl/lab/1bc5ca0c.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/lab/1bc5ca0c.0 \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/security/cacerts_supl/lab/1bc5ca0c.1:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/lab/1bc5ca0c.1 \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/security/cacerts_supl/lab/2cbfcc3a.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/lab/2cbfcc3a.0 \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/security/cacerts_supl/lab/35ef1c14.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/lab/35ef1c14.0 \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/security/cacerts_supl/lab/399e7759.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/lab/399e7759.0 \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/security/cacerts_supl/lab/586933d9.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/lab/586933d9.0 \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/security/cacerts_supl/lab/66272d0d.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/lab/66272d0d.0 \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/security/cacerts_supl/lab/6f1dbe5e.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/lab/6f1dbe5e.0 \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/security/cacerts_supl/lab/b5805141.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/lab/b5805141.0 \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/security/cacerts_supl/lab/b805b58a.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/lab/b805b58a.0 \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/security/cacerts_supl/lab/ed7b215e.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/lab/ed7b215e.0 \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/security/cacerts_supl/lab/ef4b31e6.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/lab/ef4b31e6.0 \
     vendor/xiaomi/camellia/proprietary/vendor/etc/slp_conf:$(TARGET_COPY_OUT_VENDOR)/etc/slp_conf \
     vendor/xiaomi/camellia/proprietary/vendor/etc/special_pws_channel.xml:$(TARGET_COPY_OUT_VENDOR)/etc/special_pws_channel.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/st21nfc_conf.txt:$(TARGET_COPY_OUT_VENDOR)/etc/st21nfc_conf.txt \
@@ -314,12 +371,22 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/camellia/proprietary/vendor/etc/thermal-youtube.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-youtube.conf \
     vendor/xiaomi/camellia/proprietary/vendor/etc/thermald-devices.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermald-devices.conf \
     vendor/xiaomi/camellia/proprietary/vendor/etc/vendor-apns-conf.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vendor-apns-conf.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/vintf/manifest/android.hardware.tetheroffload-V1-service.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.tetheroffload-V1-service.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/vintf/manifest/gnss-default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/gnss-default.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/vintf/manifest/gnss-mtk.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/gnss-mtk.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/vintf/manifest/manifest_allocator.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/manifest_allocator.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.4-service.widevine.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/manifest_android.hardware.drm@1.4-service.widevine.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/vintf/manifest/manifest_hwcomposer.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/manifest_hwcomposer.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/vintf/manifest/manifest_media_c2_default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/manifest_media_c2_default.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/vintf/manifest/mapper.mediatek.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/mapper.mediatek.xml \
+    vendor/xiaomi/camellia/proprietary/vendor/etc/vintf/manifest/mtk_lbs_service.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/mtk_lbs_service.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/virtual-spn-conf-by-efgid1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/virtual-spn-conf-by-efgid1.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/virtual-spn-conf-by-efpnn.xml:$(TARGET_COPY_OUT_VENDOR)/etc/virtual-spn-conf-by-efpnn.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/virtual-spn-conf-by-efspn.xml:$(TARGET_COPY_OUT_VENDOR)/etc/virtual-spn-conf-by-efspn.xml \
     vendor/xiaomi/camellia/proprietary/vendor/etc/virtual-spn-conf-by-imsi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/virtual-spn-conf-by-imsi.xml \
     vendor/xiaomi/camellia/proprietary/vendor/firmware/BT_FW.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/BT_FW.cfg \
     vendor/xiaomi/camellia/proprietary/vendor/firmware/WIFI_RAM_CODE_soc2_2_1_1.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/WIFI_RAM_CODE_soc2_2_1_1.bin \
+    vendor/xiaomi/camellia/proprietary/vendor/firmware/WIFI_RAM_CODE_soc2_2_1a_1.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/WIFI_RAM_CODE_soc2_2_1a_1.bin \
     vendor/xiaomi/camellia/proprietary/vendor/firmware/WMT_SOC.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/WMT_SOC.cfg \
     vendor/xiaomi/camellia/proprietary/vendor/firmware/aw87559_pid_5a_fm_0.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw87559_pid_5a_fm_0.bin \
     vendor/xiaomi/camellia/proprietary/vendor/firmware/aw87559_pid_5a_music_0.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw87559_pid_5a_music_0.bin \
@@ -344,8 +411,11 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/camellia/proprietary/vendor/firmware/nt36672d_tm_03_ts_fw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/nt36672d_tm_03_ts_fw.bin \
     vendor/xiaomi/camellia/proprietary/vendor/firmware/nt36672d_tm_03_ts_mp.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/nt36672d_tm_03_ts_mp.bin \
     vendor/xiaomi/camellia/proprietary/vendor/firmware/soc2_2_ram_bt_1_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc2_2_ram_bt_1_1_hdr.bin \
+    vendor/xiaomi/camellia/proprietary/vendor/firmware/soc2_2_ram_bt_1a_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc2_2_ram_bt_1a_1_hdr.bin \
     vendor/xiaomi/camellia/proprietary/vendor/firmware/soc2_2_ram_mcu_1_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc2_2_ram_mcu_1_1_hdr.bin \
+    vendor/xiaomi/camellia/proprietary/vendor/firmware/soc2_2_ram_mcu_1a_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc2_2_ram_mcu_1a_1_hdr.bin \
     vendor/xiaomi/camellia/proprietary/vendor/firmware/soc2_2_ram_wifi_1_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc2_2_ram_wifi_1_1_hdr.bin \
+    vendor/xiaomi/camellia/proprietary/vendor/firmware/soc2_2_ram_wifi_1a_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc2_2_ram_wifi_1a_1_hdr.bin \
     vendor/xiaomi/camellia/proprietary/vendor/firmware/st21nfc_fw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/st21nfc_fw.bin \
     vendor/xiaomi/camellia/proprietary/vendor/firmware/txpowerctrl.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/txpowerctrl.cfg \
     vendor/xiaomi/camellia/proprietary/vendor/firmware/wifi.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi.cfg \
@@ -376,116 +446,55 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/camellia/proprietary/vendor/thh/ta/isee_model.json:$(TARGET_COPY_OUT_VENDOR)/thh/ta/isee_model.json
 
 PRODUCT_PACKAGES += \
-    libaedv \
-    libbwc \
-    libfile_op \
-    libgz_uree \
-    libion_mtk \
-    libion_ulit \
-    libladder \
-    libmtkcutils \
-    libmtkproperty \
-    libmtkrillog \
-    libnvram \
-    libnvram_sec \
-    libmtk_drvb \
     AVCSecureVdecCA \
     HEVCSecureVdecCA \
     VP9SecureVdecCA \
+    android.hardware.camera.provider@2.6-impl-mediatek \
+    android.hardware.drm@1.4-service.widevine \
+    android.hardware.gnss-impl-mediatek \
+    android.hardware.gnss-service.mediatek \
+    android.hardware.graphics.allocator-V2-mediatek \
+    android.hardware.graphics.allocator-V2-service-mediatek \
+    android.hardware.graphics.composer@3.3-service \
+    android.hardware.keymaster@4.1-service.beanpod \
+    android.hardware.media.c2-mediatek \
+    android.hardware.secure_element@1.2-service-mediatek \
+    arm.graphics-V5-ndk \
     audio.primary.mt6833 \
     audio.r_submix.mt6833 \
     awinic.audio.effect \
-    sound_trigger.primary.default \
-    libMtkSpeechEnh \
-    lib_iir \
-    lib_speech_enh \
-    libalsautils-v31 \
-    libaudio_param_parser-vnd \
-    libaudiocompensationfilter_vendor \
-    libaudiocompensationfilterc \
-    libaudiocomponentengine_vendor \
-    libaudiocomponentenginec \
-    libaudiocustparam_vendor \
-    libaudiodcrflt_vendor \
-    libaudiofmtconv \
-    libaudioloudc \
-    libaudioprimarydevicehalifclient \
-    libaudiotoolkit_vendor \
-    libaurisysdemo \
-    libbessound_hd_mtk_vendor \
-    libblisrc32_vendor \
-    libcvsd_mtk \
-    libfgauge_gm30 \
-    libgz_gp_client \
-    libmsbc_mtk \
-    libmtcloader \
-    libmtklimiter_vendor \
-    libmtkshifter_vendor \
-    libnxp_extamp_intf \
-    librt_extamp_intf \
-    libspeech_enh_lib \
-    libspeechparser_vendor \
-    libthermalalgo \
-    libvcodec_oal \
-    libvcodec_utility \
-    libvcodecdrv \
-    libvcodecdrv_header_stub \
-    libvow_ap_test_aa \
-    libvow_ap_test_dd \
-    libvow_ap_test_ha \
-    libvow_ap_test_hh \
-    libvow_ap_test_nn \
-    libvpu5 \
-    libvpud_vcodec \
-    vendor.mediatek.hardware.audio@7.1 \
-    arm.graphics-V1-ndk_platform \
-    libGLES_mali \
-    libGLES_meow \
-    libMEOW_data \
-    libMEOW_gift \
-    libMEOW_qt \
-    libMEOW_trace \
+    bp_kmsetkey_ca \
+    camerahalserver \
+    ccci_mdinit \
+    ccci_rpcd \
+    consumerir.common \
+    fingerprint.fpc.default \
+    fuelgauged \
+    fuelgauged_nvram \
+    gatekeeper.beanpod \
     gc02m1b_aac_depth_mipi_mono_IdxMgr \
     gc02m1b_aac_depth_mipi_mono_tuning \
     gc02m1b_qtech_depth_mipi_mono_IdxMgr \
     gc02m1b_qtech_depth_mipi_mono_india_tuning \
     gc02m1b_qtech_depth_mipi_mono_tuning \
+    gf_fingerprint.goodix.default \
+    gps.default \
+    gsm0710muxd \
     hi259h_aac_macro_mipi_raw_IdxMgr \
     hi259h_aac_macro_mipi_raw_tuning \
     hi259h_qtech_macro_mipi_raw_IdxMgr \
     hi259h_qtech_macro_mipi_raw_india_tuning \
     hi259h_qtech_macro_mipi_raw_tuning \
+    hq_algoutils \
     hq_asd \
-    android.hardware.camera.provider@2.6-impl-mediatek \
-    android.hardware.gnss-impl-mediatek \
-    android.hardware.gnss@2.1-impl-mediatek \
-    android.hardware.graphics.allocator@4.0-impl-mediatek \
-    android.hardware.graphics.mapper@4.0-impl-mediatek \
-    consumerir.common \
-    fingerprint.fpc.default \
-    gatekeeper.beanpod \
-    gf_fingerprint.goodix.default \
-    gps.default \
-    hwcomposer.mt6833 \
-    sensors.mt6833 \
-    vendor.mediatek.hardware.camera.atms@1.0-impl \
-    vendor.mediatek.hardware.camera.bgservice@1.1-impl \
-    vendor.mediatek.hardware.camera.ccap@1.0-impl \
-    vendor.mediatek.hardware.camera.isphal@1.0-impl \
-    vendor.mediatek.hardware.camera.lomoeffect@1.0-impl \
-    vendor.mediatek.hardware.mms@1.6-impl \
-    vendor.mediatek.hardware.nvram@1.1-impl \
-    vendor.mediatek.hardware.pq@2.13-impl \
-    vendor.mediatek.hardware.videotelephony@1.0-impl \
-    vulkan.mali \
-    lbs_hidl_service-impl \
-    lib3a.ae.core \
+    hwcomposer.mtk_common \
     lib3a.ae \
+    lib3a.ae.core \
     lib3a.ae.stat \
+    lib3a.af \
     lib3a.af.assist \
     lib3a.af.assist.utils \
     lib3a.af.core \
-    lib3a.af \
     lib3a.alsflicker \
     lib3a.awb.core \
     lib3a.ccudrv \
@@ -500,6 +509,7 @@ PRODUCT_PACKAGES += \
     lib3a.n3d3a \
     lib3a.sensors.color \
     lib3a.sensors.flicker \
+    libAVCSecureVencCA \
     libCamera_gc02m1baacdepthmipimono_E2EHDR_Preview \
     libCamera_gc02m1baacdepthmipimono_E2EHDR_Video \
     libCamera_gc02m1baacdepthmipimono_Face_Capture \
@@ -842,7 +852,15 @@ PRODUCT_PACKAGES += \
     libDR \
     libDefaultFpsActor \
     libFrameRecord \
+    libGLES_mali \
+    libGLES_meow \
     libJpgEncPipe \
+    libMEOW_data \
+    libMEOW_gift \
+    libMEOW_qt \
+    libMEOW_trace \
+    libMiVideoFilter \
+    libMtkSpeechEnh \
     libNoFpsActor \
     libOpenCL \
     libSQLiteModule_VER_ALL \
@@ -855,20 +873,28 @@ PRODUCT_PACKAGES += \
     libSonyIMX519PdafLibrary \
     libSonyIMX519PdafLibraryWrapper \
     libTEECommon \
+    libTrueSight \
     lib_bsscore \
+    lib_iir \
     lib_sr_models \
     libaaa_ltm \
     libaaa_ltmx \
     libaal_cust \
     libaal_key \
-    libaal_mtk \
+    libaal_sec \
     libaalservice \
+    libaedv \
     libaiawb_moon \
     libaiawb_moon_model \
     libaiawb_p1ggm \
     libaiawb_sun \
     libaiawb_sun_model \
+    libaiselector \
     libalCFR \
+    libanc_dc_base \
+    libanc_fullhdr \
+    libanc_night \
+    libanc_night_preview \
     libappgamepq \
     libarcbokeh.preview \
     libarcsoft_beautyshot \
@@ -876,15 +902,31 @@ PRODUCT_PACKAGES += \
     libarcsoft_fbpre \
     libarcsoft_hdr_preview \
     libarcsoft_supernight \
+    libaudio_param_parser-vnd \
+    libaudiocompensationfilter_vendor \
+    libaudiocompensationfilterc \
+    libaudiocomponentengine_vendor \
+    libaudiocomponentenginec \
+    libaudiocustparam_vendor \
+    libaudiodcrflt_vendor \
+    libaudiofmtconv \
+    libaudioloudc \
+    libaudioprimarydevicehalifclient \
+    libaudiotoolkit_vendor \
+    libaurisysdemo \
+    libbessound_hd_mtk_vendor \
+    libblisrc32_vendor \
+    libbluetooth_audio_session_aidl_mtk \
     libbluetooth_mtk \
-    libbluetooth_mtk_pure \
     libbt-vendor \
+    libbwc \
     libc++_shared \
     libcam.afhal \
     libcam.chdr \
     libcam.feature_utils \
     libcam.hal3a.cctsvr \
     libcam.hal3a.log \
+    libcam.hal3a.v3 \
     libcam.hal3a.v3.ae \
     libcam.hal3a.v3.ai3a \
     libcam.hal3a.v3.awb \
@@ -895,12 +937,11 @@ PRODUCT_PACKAGES += \
     libcam.hal3a.v3.nvram.50 \
     libcam.hal3a.v3.platform \
     libcam.hal3a.v3.resultpool \
-    libcam.hal3a.v3 \
+    libcam.halisp \
     libcam.halisp.buf \
     libcam.halisp.common \
-    libcam.halisp \
-    libcam.halsensor.hwintegration \
     libcam.halsensor \
+    libcam.halsensor.hwintegration_mt6833 \
     libcam.iopipe \
     libcam.isptuning \
     libcam.pdtblgen \
@@ -927,7 +968,6 @@ PRODUCT_PACKAGES += \
     libcamalgo.vpudsdn \
     libcamalgo.vsf \
     libcamalgo.warp \
-    libcamdrv_imem \
     libcamdrv_isp \
     libcamdrv_tuning_mgr \
     libcamdrv_twin \
@@ -937,6 +977,7 @@ PRODUCT_PACKAGES += \
     libcamera.customawb \
     libcamera.customflk \
     libcamera_scene \
+    libcameracustom \
     libcameracustom.camera.3a \
     libcameracustom.camera.isp \
     libcameracustom.camera.sensors \
@@ -944,27 +985,24 @@ PRODUCT_PACKAGES += \
     libcameracustom.eis \
     libcameracustom.flashlight \
     libcameracustom.lens \
-    libcameracustom \
-    libcares_naptr \
     libcarrierconfig \
     libccci_util \
-    libcodec2_hidl@1.0-v31 \
-    libcodec2_hidl@1.1-v31 \
-    libcodec2_hidl@1.2-v31 \
-    libcodec2_hidl_plugin-v31 \
+    libchromanr \
+    libcodec2_fsr \
     libcodec2_mtk_c2store \
     libcodec2_mtk_vdec \
     libcodec2_mtk_venc \
-    libcodec2_soft_common-v31 \
-    libcodec2_vndk-v31 \
+    libcodec2_vpp_fa_plugin \
+    libcodec2_vpp_mi_plugin \
     libcodec2_vpp_qt_plugin \
     libcodec2_vpp_rs_plugin \
     libcomposer_ext \
     libconnfem \
     libcustom_nvram \
+    libcvsd_mtk \
     libdip_drv \
-    libdip_imem \
     libdip_postproc \
+    libdpframework \
     libdre \
     libeffecthal.base \
     libfeature.face \
@@ -976,19 +1014,23 @@ PRODUCT_PACKAGES += \
     libfeature_lmv \
     libfeature_rss \
     libfeatureiodrv_mem \
+    libfgauge_gm30 \
+    libfile_op \
     libfingerprint.default \
     libforkexecwrap \
     libformatter \
-    libgamehdr \
     libged \
     libgf_ca \
     libgf_hal \
     libgoodixhwfingerprint \
     libgpu_aux \
     libgpud \
+    libgpudataproducer \
     libgralloc_extra \
     libgralloc_metadata \
     libgralloctypes_mtk \
+    libgz_gp_client \
+    libgz_uree \
     libhdrvideo \
     libheichal \
     libhfmanager \
@@ -1001,37 +1043,49 @@ PRODUCT_PACKAGES += \
     libimageio_plat_pipe \
     libimgsensorca \
     libimsg_log \
+    libion_mtk \
+    libion_ulit \
     libispcameraca \
     libjpeg-alpha-oal_vendor \
     libjpeg-alpha_vendor \
-    libksensor \
+    libladder \
     liblpcnr \
-    libm4u \
     libmfllcore \
     libmi_bokehpre \
+    libmialgo_ai_vision \
+    libmialgo_sd \
+    libmialgo_utils \
     libmialgoengine \
     libmibokeh_mt6873 \
     libmipc \
+    libmisight \
+    libmisound \
+    libmmagent \
     libmml \
     libmnetlink_v104 \
     libmnl \
+    libmorpho_HdrChecker \
+    libmorpho_Ldc \
+    libmorpho_ldc_preview \
+    libmorpho_video_stabilizer \
     libmpbase \
+    libmsbc_mtk \
     libmsnr \
     libmtk-fusion-ril-prop-vsim \
     libmtk-ril \
-    libmtkares \
+    libmtk_drvb \
     libmtkcam.atmseventmgr \
+    libmtkcam.debugwrapper \
     libmtkcam.eventcallback \
     libmtkcam.featurepipe.capture \
     libmtkcam.featurepipe.depthmap \
     libmtkcam.featurepipe.streaming \
     libmtkcam.featurepipe.vsdof_util \
     libmtkcam.logicalmodule \
+    libmtkcam_3rdparty \
     libmtkcam_3rdparty.core \
     libmtkcam_3rdparty.customer \
     libmtkcam_3rdparty.mtk \
-    libmtkcam_3rdparty \
-    libmtkcam_3rdparty.vidhance \
     libmtkcam_calibration_convertor \
     libmtkcam_calibration_provider \
     libmtkcam_debugutils \
@@ -1048,8 +1102,13 @@ PRODUCT_PACKAGES += \
     libmtkcam_featureutils \
     libmtkcam_fwkutils \
     libmtkcam_grallocutils \
+    libmtkcam_hal_aidl_common \
+    libmtkcam_hal_aidl_device \
+    libmtkcam_hal_aidl_provider \
+    libmtkcam_hal_aidl_utils \
     libmtkcam_hwnode \
     libmtkcam_hwutils \
+    libmtkcam_imem \
     libmtkcam_imgbuf \
     libmtkcam_mapping_mgr \
     libmtkcam_metadata \
@@ -1070,43 +1129,62 @@ PRODUCT_PACKAGES += \
     libmtkcam_pipelinemodel_session \
     libmtkcam_pipelinemodel_utils \
     libmtkcam_pipelinemodel_zsl \
+    libmtkcam_pipelinepolicy \
     libmtkcam_pipelinepolicy-aov \
     libmtkcam_pipelinepolicy-security \
     libmtkcam_pipelinepolicy-smvr \
-    libmtkcam_pipelinepolicy \
     libmtkcam_pipelinepolicy_factory \
     libmtkcam_prerelease \
     libmtkcam_rsc \
     libmtkcam_scenariorecorder \
     libmtkcam_stdutils \
+    libmtkcam_streaminfo_plugin-p1stt \
     libmtkcam_streamutils \
     libmtkcam_synchelper \
     libmtkcam_sysutils \
     libmtkcam_tuning_utils \
     libmtkcam_ulog \
-    libmtkcam_vsync_util \
     libmtkconfig \
     libmtkconfigutils \
+    libmtkcutils \
     libmtkhardware_legacy \
-    libmtkisp_metadata \
+    libmtkisp_metadata_v3 \
+    libmtklimiter_vendor \
     libmtkmipc-ril \
     libmtknetcap \
     libmtknetutils \
+    libmtkproperty \
+    libmtkrillog \
     libmtkrilutils \
+    libmtkshifter_vendor \
+    libmtkspparser \
     libmtksysutils \
     libmtktinyxml \
     libmtkutils \
+    libnbaio_mono \
+    libneuron_runtime.6 \
+    libnvram \
+    libnvram_sec \
+    libnxp_extamp_intf \
     liboemcrypto \
     libpq_cust_base \
+    libpq_sec \
     libpqframework \
+    libpqhdrmetaparser \
     libpqparamparser \
+    libpqsharememory \
+    libpqtuning \
+    libpqxmlparser \
     libratconfig \
     librilfusion \
-    librpc \
+    librt_extamp_intf \
+    libscltm \
     libsdk_sr \
+    libsdrparser \
     libsensor_custom \
-    libsfplugin_ccodec_utils-v31 \
-    libstagefright_bufferqueue_helper-v33 \
+    libsilkybrightnesscore \
+    libspeech_enh_lib \
+    libspeechparser_vendor \
     libstereoinfoaccessor_vsdof \
     libstorage_otp \
     libsysenv \
@@ -1116,20 +1194,32 @@ PRODUCT_PACKAGES += \
     libtrm \
     libudf \
     liburee_meta_drmkeyinstall \
+    libvcodec_oal \
+    libvcodec_utility_v3a \
+    libvcodecdrv_header_stub \
+    libvcodecdrv_v3a \
     libvia-ril \
-    libviagpsrpc \
     libviamipc-ril \
     libvideofilter_only \
     libvidhance \
+    libvpu5 \
+    libvpudv3a_vcodec \
+    libwa_rtdof \
     libwifi-hal-mtk \
     libwpfa \
-    libwvhidl \
-    libxmi_high_dynamic_range \
     libwvdrmengine \
-    libaiselector \
-    libdpframework \
-    libpq_prot \
-    libmtkcam_streaminfo_plugin-p1stt \
+    libwvhidl \
+    libxlog \
+    libxmi_high_dynamic_range \
+    mapper.mediatek \
+    mi_thermald \
+    mnld \
+    mtk_agpsd \
+    mtk_lbs_service \
+    mtk_lbs_service-impl \
+    mtkfusionrild \
+    netdagent \
+    nvram_daemon \
     ov02b10_aac_macro_mipi_raw_IdxMgr \
     ov02b10_aac_macro_mipi_raw_tuning \
     ov48b_aac_main_mipi_raw_IdxMgr \
@@ -1142,41 +1232,71 @@ PRODUCT_PACKAGES += \
     ov8856_ofilm_front_mipi_raw_IdxMgr \
     ov8856_ofilm_front_mipi_raw_india_tuning \
     ov8856_ofilm_front_mipi_raw_tuning \
+    sensors.mt6833 \
+    teei_daemon \
+    tetheroffloadservice \
+    thermal \
+    thermal_manager \
+    thermalloadalgod \
+    v3avpud \
+    vendor.mediatek.hardware.bluetooth.audio-V1-ndk \
     vendor.mediatek.hardware.bluetooth.audio@2.1 \
     vendor.mediatek.hardware.bluetooth.audio@2.2 \
-    vendor.mediatek.hardware.camera.atms@1.0 \
-    vendor.mediatek.hardware.camera.bgservice@1.0 \
-    vendor.mediatek.hardware.camera.bgservice@1.1 \
+    vendor.mediatek.hardware.camera.atms-V1-ndk \
+    vendor.mediatek.hardware.camera.atms_aidl@1.0-impl \
+    vendor.mediatek.hardware.camera.bgservice-V1-ndk \
+    vendor.mediatek.hardware.camera.bgservice_aidl@1.0-impl \
     vendor.mediatek.hardware.camera.ccap@1.0 \
+    vendor.mediatek.hardware.camera.ccap@1.0-impl \
     vendor.mediatek.hardware.camera.frhandler@1.0 \
+    vendor.mediatek.hardware.camera.isphal-V1-ndk \
     vendor.mediatek.hardware.camera.isphal@1.0 \
-    vendor.mediatek.hardware.camera.lomoeffect@1.0 \
+    vendor.mediatek.hardware.camera.isphal_aidl@1.0-impl \
+    vendor.mediatek.hardware.camera.postproc-V1-ndk \
     vendor.mediatek.hardware.camera.postproc@1.0 \
+    vendor.mediatek.hardware.camera.postproc_aidl@1.0-impl \
     vendor.mediatek.hardware.camera.security@1.0 \
+    vendor.mediatek.hardware.composer_ext-V1-ndk \
     vendor.mediatek.hardware.composer_ext@1.0 \
-    vendor.mediatek.hardware.lbs@1.0 \
+    vendor.mediatek.hardware.gnss-V2-ndk \
+    vendor.mediatek.hardware.gnss-impl \
+    vendor.mediatek.hardware.lbs-V1-ndk \
+    vendor.mediatek.hardware.mmagent-V1-ndk \
+    vendor.mediatek.hardware.mmagent-service \
     vendor.mediatek.hardware.mmagent@1.0 \
     vendor.mediatek.hardware.mmagent@1.1 \
-    vendor.mediatek.hardware.mms@1.0 \
-    vendor.mediatek.hardware.mms@1.1 \
-    vendor.mediatek.hardware.mms@1.2 \
-    vendor.mediatek.hardware.mms@1.3 \
-    vendor.mediatek.hardware.mms@1.4 \
-    vendor.mediatek.hardware.mms@1.5 \
-    vendor.mediatek.hardware.mms@1.6 \
-    vendor.mediatek.hardware.mtkradioex@2.0 \
-    vendor.mediatek.hardware.mtkradioex@3.0 \
+    vendor.mediatek.hardware.mms-V1-ndk \
+    vendor.mediatek.hardware.mms-service \
+    vendor.mediatek.hardware.mtkpower-V1-ndk \
+    vendor.mediatek.hardware.mtkradioex.assist-V2-ndk \
+    vendor.mediatek.hardware.mtkradioex.atci-V1-ndk \
+    vendor.mediatek.hardware.mtkradioex.cap-V1-ndk \
+    vendor.mediatek.hardware.mtkradioex.data-V3-ndk \
+    vendor.mediatek.hardware.mtkradioex.dch-V2-ndk \
+    vendor.mediatek.hardware.mtkradioex.em-V1-ndk \
+    vendor.mediatek.hardware.mtkradioex.ims-V2-ndk \
+    vendor.mediatek.hardware.mtkradioex.messaging-V1-ndk \
+    vendor.mediatek.hardware.mtkradioex.modem-V3-ndk \
+    vendor.mediatek.hardware.mtkradioex.mwi-V1-ndk \
+    vendor.mediatek.hardware.mtkradioex.network-V1-ndk \
+    vendor.mediatek.hardware.mtkradioex.rcs-V2-ndk \
+    vendor.mediatek.hardware.mtkradioex.rsu-V1-ndk \
+    vendor.mediatek.hardware.mtkradioex.se-V1-ndk \
+    vendor.mediatek.hardware.mtkradioex.sim-V1-ndk \
+    vendor.mediatek.hardware.mtkradioex.sim-V2-ndk \
+    vendor.mediatek.hardware.mtkradioex.smartratswitch-V1-ndk \
+    vendor.mediatek.hardware.mtkradioex.voice-V1-ndk \
+    vendor.mediatek.hardware.netdagent-V1-ndk \
     vendor.mediatek.hardware.netdagent@1.0 \
-    vendor.mediatek.hardware.nvram@1.0 \
-    vendor.mediatek.hardware.nvram@1.1 \
+    vendor.mediatek.hardware.nvram-V1-ndk \
+    vendor.mediatek.hardware.nvram-impl \
+    vendor.mediatek.hardware.nvram-service \
     vendor.mediatek.hardware.power@1.1 \
     vendor.mediatek.hardware.power@2.0 \
     vendor.mediatek.hardware.pq@2.0 \
     vendor.mediatek.hardware.pq@2.1 \
     vendor.mediatek.hardware.pq@2.10 \
     vendor.mediatek.hardware.pq@2.11 \
-    vendor.mediatek.hardware.pq@2.12 \
-    vendor.mediatek.hardware.pq@2.13 \
     vendor.mediatek.hardware.pq@2.2 \
     vendor.mediatek.hardware.pq@2.3 \
     vendor.mediatek.hardware.pq@2.4 \
@@ -1185,54 +1305,15 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.pq@2.7 \
     vendor.mediatek.hardware.pq@2.8 \
     vendor.mediatek.hardware.pq@2.9 \
-    vendor.mediatek.hardware.videotelephony@1.0 \
-    gnss-mtk.xml \
-    gnss@2.1-service.xml \
-    lbs_hidl_service@1.0.xml \
-    manifest_android.hardware.drm@1.4-service.widevine.xml \
-    manifest_media_c2_V1_2_default.xml \
-    bp_kmsetkey_ca \
-    ccci_mdinit \
-    ccci_rpcd \
-    chipinfo \
-    fuelgauged \
-    fuelgauged_nvram \
-    gsm0710muxd \
-    android.hardware.drm@1.4-service.widevine \
-    android.hardware.gnss-service.mediatek \
-    android.hardware.graphics.allocator@4.0-service-mediatek \
-    android.hardware.keymaster@4.1-service.beanpod \
-    android.hardware.media.c2@1.2-mediatek-64b \
-    android.hardware.secure_element@1.2-service-mediatek \
-    camerahalserver \
-    mtkfusionrild \
-    tetheroffloadservice \
-    vendor.mediatek.hardware.mms@1.6-service \
-    vendor.mediatek.hardware.nvram@1.1-service \
-    vendor.mediatek.hardware.pq@2.2-service \
-    vtservice_hidl \
-    lbs_hidl_service \
-    lib3a.ccu.ddr \
-    lib3a.ccu.dm \
-    lib3a.ccu.pm \
-    mi_thermald \
-    mnld \
-    mtk_agpsd \
-    netdagent \
-    nvram_daemon \
-    teei_daemon \
-    thermal \
-    thermal_manager \
-    thermalloadalgod \
-    vpud \
+    vendor.mediatek.hardware.pq_aidl-V2-ndk \
+    vendor.mediatek.hardware.pq_aidl-V4-ndk \
+    vendor.mediatek.hardware.pq_aidl-V7-ndk \
+    vendor.mediatek.hardware.pq_aidl-impl \
+    vendor.mediatek.hardware.pq_aidl-service \
+    vendor.mediatek.hardware.videotelephony-V1-ndk \
+    vendor.mediatek.hardware.videotelephony-impl \
+    vtservice_aidl \
+    vulkan.mali \
     wlan_assistant \
     wmt_launcher \
     wmt_loader
-
-PRODUCT_PACKAGES += \
-    vendor_bin_hw_android_hardware_media_c2@1_2-mediatek \
-    vendor_lib_libmtk_drvb_so \
-    vendor_lib64_libaiselector_so \
-    vendor_lib64_libdpframework_so \
-    vendor_lib64_libmtk_drvb_so \
-    vendor_lib64_libpq_prot_so

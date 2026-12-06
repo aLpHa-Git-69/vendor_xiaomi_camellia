@@ -1,1 +1,4 @@
 libOpenCL.so
+libmpbase.so 64
+libmialgoengine.so 64
+libc++_shared.so 64
