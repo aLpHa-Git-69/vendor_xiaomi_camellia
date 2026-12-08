@@ -13420,6 +13420,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcam.utils.sensorprovider.so",
             ],
             shared_libs: [
+                "libshim_sensors_v1",
                 "liblog",
                 "libmtkcam_ulog",
                 "libutils",
