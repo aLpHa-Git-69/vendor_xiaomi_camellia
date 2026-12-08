@@ -1744,6 +1744,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/lib3a.ae.stat.so",
             ],
             shared_libs: [
+                "liblog",
                 "libm",
                 "libdl",
                 "libc",
@@ -2047,6 +2048,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/lib3a.flash.so",
             ],
             shared_libs: [
+                "liblog",
                 "libSQLiteModule_VER_ALL",
                 "libm",
                 "libdl",
@@ -2207,6 +2209,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/lib3a.sensors.color.so",
             ],
             shared_libs: [
+                "liblog",
                 "libm",
                 "libdl",
                 "libc",
@@ -2230,6 +2233,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/lib3a.sensors.flicker.so",
             ],
             shared_libs: [
+                "liblog",
                 "libm",
                 "libdl",
                 "libc",
@@ -10637,6 +10641,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libSQLiteModule_VER_ALL.so",
             ],
             shared_libs: [
+                "liblog",
                 "libm",
                 "libdl",
                 "libc",
@@ -11041,6 +11046,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libaaa_ltm.so",
             ],
             shared_libs: [
+                "liblog",
                 "libm",
                 "libdl",
                 "libc",
