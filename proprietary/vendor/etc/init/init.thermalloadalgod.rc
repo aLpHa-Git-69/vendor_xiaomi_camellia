@@ -2,3 +2,5 @@ service thermalloadalgod /vendor/bin/thermalloadalgod
     class main
     user system
     group system
+    oneshot
+    disabled
